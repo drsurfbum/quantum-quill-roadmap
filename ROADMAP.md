@@ -1,6 +1,6 @@
 # Quantum Quill feature roadmap
 
-Status checked December 1, 2026. Feature checkpoint: December 1, 2026 (`4e1faa32e0c137e2394441f36dcae10703785c7d`).
+Status checked December 1, 2026. Feature checkpoint: December 1, 2026 (`b7b3d5d8817940dfeae4429bd7c8103ed4b28cb3`).
 
 A dependable place to plan a story, build its world, and keep writing. Novel writing comes first; the foundations should also serve other kinds of storytelling.
 
@@ -8,7 +8,7 @@ Canonical app repository: https://github.com/drsurfbum/quantum-quill-app
 
 This is a manually maintained snapshot, not live sync. Working locally is not a deployment or main-branch merge claim. No delivery dates or percentage-complete estimate are assigned.
 
-December 1 release. The read-only workspace assistant, personal OpenAI key setup and monthly cost counter are live at https://quantquill.io on 4e1faa3, which includes app PRs #8, #9 and #10. All four GitHub checks passed on the candidate, which has the same files as the merged release. The local suite passed 541 tests. Hosted checks verified the signed-in setup and empty cost counter, billing consent, the illustrated guide, app health, and anonymous access denial. The deployed JavaScript, CSS and guide matched the reviewed build. A paid OpenAI reply and its resulting charge remain to be verified with a tester’s own key. The separate desktop MCP integration, ChatGPT subscription sign-in and physical iPad keyboard checks remain open.
+December 1 public manual release. App PR #11 is live at https://quantquill.io/help/manual/index.html (b7b3d5d). Nine articles explain the writing method, first session, and Story Bible. The links-in-prose walkthrough covers selecting a phrase, opening the card, finding a mention and unlinking it. The hosted articles, styles, images and app assets matched the reviewed build, and the health check passed. The preceding release introduced the personal-key assistant. Live provider billing, desktop MCP acceptance, and physical iPad keyboard testing remain open.
 
 ## Milestones
 
@@ -535,21 +535,21 @@ Report bugs, confusing experiences and ideas from inside QQ without leaving your
 
 **Available in alpha · Workspace**
 
-Find your way around the workspace with an optional tour and illustrated Home Screen instructions.
+Explore the optional tour, illustrated Home Screen instructions, and the public writer manual and Story Bible wiki.
 
 - Ten steps introduce projects, planning, manuscript navigation, prose, Story Bible, context cards and Help; starting inside a project skips the dashboard step.
 - Skip, keyboard controls and Help → Replay tour; an empty account can continue after creating its first project through the existing wizard.
 - Account-scoped browser preferences, save/recovery/dialog pauses, responsive target positioning and no tour-created chapters or prose edits.
 - Public iPad Safari/Android Chrome Home Screen guide at /help/install, linked from Login and Help. Help opens a separate tab so writing stays open; all instructions remain readable independently of the illustrations.
-- A user-manual wiki is being drafted separately, explaining the writing method, workspace differences and a guided first session without assuming prior writing-software knowledge.
+- Public manual linked from sign-in and Help, with writing and app maps, a first-session walkthrough, all seven Story Bible collections, and guides to relationships, scene cards and prose mentions. The Story Bible library and writing context link directly to their guides.
 
-**Boundary:** Live in the alpha, alongside QQ-14 guided entries. The interface tour and Story Bible guidance remain separate, optional flows. Preferences are local to each browser, not synced across devices. Native screen-reader and broader device certification remain open. The Home Screen guide documents browser shortcuts; it does not add offline support, native/store installation, a guaranteed icon or persistent sign-in. Actual physical iPad/Android installation remains unverified. The manual is a private draft, not linked from the alpha or publicly published. Its visual diagram rendering and a fresh walkthrough against the app remain unverified.
+**Boundary:** Live in the alpha, alongside QQ-14 guided entries. The interface tour and Story Bible guidance remain separate, optional flows. Preferences are local to each browser, not synced across devices. Native screen-reader and broader device certification remain open. The Home Screen guide documents browser shortcuts; it does not add offline support, native/store installation, a guaranteed icon or persistent sign-in. Actual physical iPad/Android installation remains unverified. The website manual is public and uses fictional examples. Writer usability testing remains open.
 
 **Acceptance:** Navigation advances once after the destination loads; Back and replay work; empty and compact layouts remain usable; missing controls provide an exit; save/recovery flows take priority and existing writing stays unchanged.
 
 **Prerequisites:** QQ-01, QQ-08, QQ-10
 
-**Evidence / basis:** Live release 6ecad66; feature d6fb8f6; docs/INTERFACE_TOUR.md. October 26: exact-release CI passed 403 tests / 40 suites, TypeScript, production build and synthetic database/upload restore. Desktop/390px fixture walkthroughs passed. Live tour, reload/replay/skip, session continuity and unchanged inspected prose/formatting verified without editing hosted writing. November 20: guide released in PR #7 as 0e5f7b2; all ten steps, keyboard controls, responsive/dark/reduced-motion checks pass. Chrome/WebKit verify opening Help while copied-scene writing saves. Public hosted guide and navigation verified anonymously. November 30 PM review found the November 23 documentation handoff: one private manual landing page, two workflow diagrams and four linked topic guides. The landing page and links were read through the Pages connector; the author reported save verification for all five pages. This is draft documentation progress, not a new app release or completed usability review.
+**Evidence / basis:** Live release 6ecad66; feature d6fb8f6; docs/INTERFACE_TOUR.md. October 26: exact-release CI passed 403 tests / 40 suites, TypeScript, production build and synthetic database/upload restore. Desktop/390px fixture walkthroughs passed. Live tour, reload/replay/skip, session continuity and unchanged inspected prose/formatting verified without editing hosted writing. November 20: guide released in PR #7 as 0e5f7b2; all ten steps, keyboard controls, responsive/dark/reduced-motion checks pass. Chrome/WebKit verify opening Help while copied-scene writing saves. Public hosted guide and navigation verified anonymously. November 30 PM review found the November 23 documentation handoff: one private manual landing page, two workflow diagrams and four linked topic guides. The landing page and links were read through the Pages connector; the author reported save verification for all five pages. This is draft documentation progress, not a new app release or completed usability review. December 1 public manual release. App PR #11 is live at https://quantquill.io/help/manual/index.html (b7b3d5d). Nine articles explain the writing method, first session, and Story Bible. The links-in-prose walkthrough covers selecting a phrase, opening the card, finding a mention and unlinking it. The hosted articles, styles, images and app assets matched the reviewed build, and the health check passed. All four candidate checks and 541 local tests passed. Desktop Chrome and narrow WebKit verified manual navigation. A fictional manuscript walkthrough confirmed selected-word linking and unlinking preserved the wording.
 
 ### QQ-31 — Revisit and restore writing versions
 
@@ -657,6 +657,7 @@ Discuss a scene, develop a character or plan the next session from a companion p
 - December 1: app PR #9 merged as e873720 into the integration branch. Its file tree matched the candidate that passed all four GitHub checks. Personal OpenAI key setup is available in the merged build across Write, Outline, Storyboard, Story Bible and Overview. Render rollout, configuration and a live provider check remain pending.
 - December 1: app PR #10 at e5b3e5b replaces the personal-key request quotas with an account-scoped estimate. Provider usage, retries and interruptions are covered. A synthetic account made ten calls within a minute with both former daily caps set to one. Chromium and WebKit checks covered the estimate and saved prose. Personal-key setup was merged in PR #9. Render rollout remains pending.
 - December 1 release. The read-only workspace assistant, personal OpenAI key setup and monthly cost counter are live at https://quantquill.io on 4e1faa3, which includes app PRs #8, #9 and #10. All four GitHub checks passed on the candidate, which has the same files as the merged release. The local suite passed 541 tests. Hosted checks verified the signed-in setup and empty cost counter, billing consent, the illustrated guide, app health, and anonymous access denial. The deployed JavaScript, CSS and guide matched the reviewed build. A paid OpenAI reply and its resulting charge remain to be verified with a tester’s own key. The rollout adds a private usage ledger on the existing disk and requires no manuscript database migration.
+- December 1 public manual release. App PR #11 is live at https://quantquill.io/help/manual/index.html (b7b3d5d). Nine articles explain the writing method, first session, and Story Bible. The links-in-prose walkthrough covers selecting a phrase, opening the card, finding a mention and unlinking it. The hosted articles, styles, images and app assets matched the reviewed build, and the health check passed.
 
 ## Maintenance
 
