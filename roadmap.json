@@ -1,13 +1,13 @@
 {
   "title": "Quantum Quill",
-  "checked": "December 14, 2026",
+  "checked": "December 22, 2026",
   "featureCheckpoint": "December 14, 2026",
   "localCommit": "173b49001174c57d35c3ae8cbd1fa8324b604f1e",
   "remoteCommit": "173b49001174c57d35c3ae8cbd1fa8324b604f1e",
   "repository": "https://github.com/drsurfbum/quantum-quill-app",
   "reference": "https://drsurfbum.github.io/bimcraft-SDH/",
   "summary": "A dependable place to plan a story, build its world, and keep writing. Novel writing comes first; the foundations should also serve other kinds of storytelling.",
-  "validation": "December 14, 2026. The iPad Story Bible notes update is live at quantquill.io (173b490). The public health check and all three release workflows passed. A physical iPad check is still needed. The onboarding fixes in PR #12 and local desktop connector in draft PR #2 await release review. Both combine cleanly with this build. Their passing checks cover the previous base. Live assistant billing and real desktop conversations remain unverified.",
+  "validation": "December 22, 2026. The alpha still runs the December 14 iPad Story Bible update (173b490). The public health check passed. All three release workflows passed on December 14. Onboarding PR #12 and draft desktop connector PR #2 each combine cleanly with the live release. Their four checks each ran against the preceding release. Physical iPad testing, real desktop conversations and a billed assistant reply remain unverified.",
   "statuses": [
     {
       "id": "alpha",
@@ -134,7 +134,7 @@
     },
     {
       "title": "Refresh the independent backup and test the cost ledger",
-      "text": "The November 30 database and uploads backup passed a December 7 restore test. It predates the assistant cost ledger. The archive checksum still matched on December 14. Current disk usage and recovery windows need a fresh check.",
+      "text": "The November 30 backup passed a December 7 restore test. Its checksum matched on December 22. The next test needs to cover the database, uploads and the newer assistant cost ledger together. Current storage use and provider recovery windows remain unverified.",
       "label": "Last restore test · December 7",
       "feature": "QQ-31"
     },
@@ -706,7 +706,7 @@
         "Tiered retention review shows protected/candidate counts and storage estimates. Cleanup is dry-run only: zero versions deleted, no cleanup job and no reduced capture cadence.",
         "Named alternate drafts remain future work. Duplicate Chapter is available separately under QQ-06; each copy starts independent saved history on its first changed save."
       ],
-      "boundary": "Live in ce88058 after shared-editor reconciliation, capacity review, independent paired backup/restore and additive migrations 0007/0008. History begins with changed saves after this release; earlier drafts are not retroactively reconstructed. Retention is dry-run only: actual expiry requires separate review and implementation. Physical iPad/software-keyboard and assistive-technology acceptance remain open. Version history supplements independent backups. The November 30 database and uploads backup passed a December 7 restore test. It predates the assistant cost ledger. The archive checksum still matched on December 14. Current disk usage and recovery windows need a fresh check.",
+      "boundary": "Live in ce88058 after shared-editor reconciliation, capacity review, independent paired backup/restore and additive migrations 0007/0008. History begins with changed saves after this release; earlier drafts are not retroactively reconstructed. Retention is dry-run only: actual expiry requires separate review and implementation. Physical iPad/software-keyboard and assistive-technology acceptance remain open. Version history supplements independent backups. The November 30 backup passed a December 7 restore test. Its checksum matched on December 22. The next test needs to cover the database, uploads and the newer assistant cost ledger together. Current storage use and provider recovery windows remain unverified.",
       "acceptance": "A writer can undo/redo edits and inspect/restore a saved version without losing current work, formatting or inline references. Restore creates a new current revision, respects account/project access and conflicts, and survives reload.",
       "depends": [
         "QQ-01",
@@ -810,7 +810,8 @@
     "December 7, 2026. App PR #12 (0ca4ec9) is awaiting review and deployment. Template setup now saves a whole plot in one transaction and confirms once. In a disposable database, failure on beat eight left zero partial records. Six concurrent retries returned one Save the Cat structure with 15 distinct beats. A simulated lost confirmation followed by reload and retry returned the existing plot with all 15 beats and one success message. The empty dashboard keeps one New Project button. Chromium verified both first-use and replay spotlights, project creation, tour continuation and the populated dashboard. https://github.com/drsurfbum/quantum-quill-app/pull/12",
     "December 7 weekly review. Render serves b7b3d5d, matching the integration branch. The public health check and all three integration workflows passed. Onboarding PR #12 is ready for review with four passing checks. Both onboarding fixes await merge and deployment. Draft app PR #2 at 9ff25ca conflicts with the current alpha in server/app.ts. Its four passing checks cover the previous integration. Resolve the conflict and rerun the combined writing safeguards before testing real conversations in Claude Desktop and ChatGPT. The November 30 backup is the latest verified database and uploads pair. Its isolated restore included writing history, and the archive checksum matched again on December 7. A newer pair, current database and upload disk usage, transaction log usage and the provider recovery window remain unverified.",
     "December 7 follow-up. The desktop connector conflict is resolved on draft PR #2. The live alpha remains at b7b3d5d. A new isolated restore of the November 30 backup verified writing history and uploads. Both storage volumes are below the warning threshold. Keep all writing versions and include the cost ledger in the next independent backup.",
-    "December 14 weekly review. App PR #13 is live. Verify the iPad change in landscape with both a hardware keyboard and the on-screen keyboard, then reopen a long note. PR #12 (0ca4ec9) and draft PR #2 (9019251) each passed four checks before the iPad change and both passed a fresh merge check. Neither has shipped. The latest independent backup is two weeks old. Include the cost ledger when testing the next restore."
+    "December 14 weekly review. App PR #13 is live. Verify the iPad change in landscape with both a hardware keyboard and the on-screen keyboard, then reopen a long note. PR #12 (0ca4ec9) and draft PR #2 (9019251) each passed four checks before the iPad change and both passed a fresh merge check. Neither has shipped. The latest independent backup is two weeks old. Include the cost ledger when testing the next restore.",
+    "December 22 weekly review. No new app release or merged work awaiting deployment. Separate merge checks passed for the onboarding and desktop connector branches. Both still need tests against the December 14 release. The last independent backup is over three weeks old. No writing history was removed."
   ],
   "appUrl": "https://quantquill.io"
 }
